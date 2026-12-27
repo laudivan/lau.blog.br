@@ -200,6 +200,7 @@
   },
   "active": "b990f183d96cdcea",
   "lastOpenFiles": [
+<<<<<<< HEAD
     "content/pt/posts/2026/QueACriancaViva.md",
     "content/pt/posts/2026/PorUmMundoMaisSocial.md",
     "content/pt/posts/2026/MinhaParditude.md",
@@ -236,5 +237,43 @@
     "content/posts/2025/_index.md",
     "content/posts/2019/_index.md",
     "content/posts/2018/_index.md"
+=======
+    "content/posts/2026/_index.md",
+    "content/posts/2025/_index.md",
+    "content/posts/2019/_index.md",
+    "content/posts/2018/_index.md",
+    "content/posts/2017/_index.md",
+    "content/posts/2016/_index.md",
+    "content/posts/_index.md",
+    "content/_index.md",
+    "content/posts/2026/003/index.pt.md",
+    "content/posts/2026/002/index.en.md",
+    "content/posts/2026/003/index.en.md",
+    "content/posts/2026/002/index.pt.md",
+    "content/posts/2026/003",
+    "content/posts/2026/002",
+    "content/posts/2026/001/index.en.md",
+    "content/posts/2026/001/index.pt.md",
+    "content/posts/2025/001/index.en.md",
+    "content/posts/2025/001/index.pt.md",
+    "content/posts/2026/001",
+    "content/posts/2026",
+    "content/posts/2025/001",
+    "content/posts/2025",
+    "content/posts/2019/002/index.pt.md",
+    "content/posts/2019/002/index.en.md",
+    "content/posts/2019/001/index.en.md",
+    "content/posts/2019/001/index.pt.md",
+    "content/posts/2019/002",
+    "content/posts/2019/001",
+    "content/posts/2018/002/index.pt.md",
+    "content/posts/2018/002/index.en.md",
+    "content/posts/2018/001/index.en.md",
+    "content/posts/2018/001/index.pt.md",
+    "content/posts/2018/002",
+    "content/posts/2018/001",
+    "content/posts/2017/001/index.en.md",
+    "content/posts/2017/001/index.pt.md"
+>>>>>>> changing-folder-structure
   ]
 }

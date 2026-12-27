@@ -5,13 +5,13 @@ defaultContentLanguage: "pt"
 defaultContentLanguageInSubdir: false
 disableDefaultLanguageRedirect: false
 googleAnalytics: "G-MP0WQ14YRL"
+contentDir: "content"
 taxonomies:
   category: "categories"
   tag: "tags"
 languages:
   en:
     disabled: false
-    contentDir: "content/en"
     locale: "en-US"
     direction: "ltr"
     label: "🇺🇸"
@@ -38,7 +38,6 @@ languages:
         appendFilePath: true # to append file path to Edit link
   pt:
     disabled: false
-    contentDir: "content/pt"
     locale: "pt-BR"
     direction: "ltr"
     label: "🇧🇷"

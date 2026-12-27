@@ -4,9 +4,9 @@ author: "Laudivan Almeida"
 date: 2019-02-01T09:00:00-03:00
 tags: 
 - Poesia
-- Saúde Mental
+- SaúdeMental
 - Depressão
-- Jogos de Palavras
+- JogosDePalavras
 categories: 
 - Poemas
 draft: false
