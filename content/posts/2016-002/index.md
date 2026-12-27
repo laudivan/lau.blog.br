@@ -11,6 +11,8 @@ categories = ["Crônicas"]
 +++
 Ao retornar a Sobradinho encontrei, claro, um lugar diferente, e parecia ser para pior. Sendo assim, tratei logo de fazer o que muitos fazemos quando estamos insatisfeitos com algo: queixei-me, e muito!
 
+<!-- more -->
+
 Mas, se formos sinceros, veremos que muitas das queixas que fazemos não são direcionadas a ninguém ou mesmo a pessoas que nada podem fazer. Digo mais: se formos sinceros, veremos que muitas vezes nem sabemos bem o porquê de reclamarmos tanto. O pior é que sempre pomos a culpa, ou a responsabilidade, em outras pessoas, sejam elas políticos, empresários, corporações, etc.
 
 As queixas se intensificam ainda mais agora, que é chegado o período em que todas as denúncias e reclamações ganham mais força: na eleição municipal. É quando todos esquecem da cidade, da vida, dando início a uma grande batalha de torcidas organizadas, não pelo bem de todos, mas pelo mal do adversário.

@@ -11,6 +11,8 @@ categories = ["Chronicles"]
 +++
 Upon returning to Sobradinho, I found, of course, a different place, and it seemed to be for the worse. So, I immediately did what many of us do when we are dissatisfied with something: I complained, and a lot!
 
+<!-- more -->
+
 But, if we are honest, we will see that many of the complaints we make are not directed at anyone or even at people who can do anything about them. I'll say more: if we are honest, we will see that often we don't even know why we complain so much. The worst part is that we always place the blame, or the responsibility, on other people, be they politicians, businessmen, corporations, etc.
 
 The complaints intensify even more now, as the period arrives when all denunciations and grievances gain more strength: during the municipal election. It is when everyone forgets about the city, about life, starting a great battle of organized cheering squads, not for the good of all, but for the harm of the adversary.
