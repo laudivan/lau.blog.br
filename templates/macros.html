@@ -60,16 +60,37 @@
 
 {%- set bio            = config.extra | get(key="bio", default={}) %}
 {%- set bio_links      = bio | get(key="links", default=[]) %}
-{%- set page_extra     = page | get(key="extra", default={}) %}
-{%- set page_date      = page | get(key="date", default="") %}
-{%- set page_updated   = page | get(key="updated", default="") %}
-{%- set relative_path  = page | get(key="relative_path", default="") %}
-{%- set seo_type       = page_extra | get(key="seo", default={}) | get(key="type", default="") %}
-{%- set page_images    = page_extra | get(key="images", default=[]) %}
-{%- set section_images = section | get(key="extra", default={}) | get(key="images", default=[]) %}
-{%- set site_name      = config.title or title %}
-{%- set logo_url       = get_url(path=config.extra.logo) if config.extra.logo else "" %}
-{%- set emails         = [link.user_id for link in config.extra.social_links if link.platform == "email"] %}
+{%- set page_extra          = page | get(key="extra", default={}) %}
+{%- set page_date           = page | get(key="date", default="") %}
+{%- set page_updated        = page | get(key="updated", default="") %}
+{%- set relative_path       = page | get(key="relative_path", default="") %}
+{%- set colocated_path      = page | get(key="colocated_path", default="") %}
+{%- set seo_type            = page_extra | get(key="seo", default={}) | get(key="type", default="") %}
+{%- set social_image        = page_extra | get(key="social_image", default="") %}
+{%- set social_image_alt    = page_extra | get(key="social_image_alt", default="") %}
+{%- set page_images         = page_extra | get(key="images", default=[]) %}
+{%- set section_images      = section | get(key="extra", default={}) | get(key="images", default=[]) %}
+{%- set site_name           = config.title or title %}
+{%- set logo_url            = get_url(path=config.extra.logo) if config.extra.logo else "" %}
+{%- set emails              = [link.user_id for link in config.extra.social_links if link.platform == "email"] %}
+
+{%- set social_image_url = "" %}
+{%- set social_image_width = 0 %}
+{%- set social_image_height = 0 %}
+{%- if social_image %}
+  {%- if social_image is starting_with(pat="http://") or social_image is starting_with(pat="https://") %}
+    {%- set social_image_url = social_image %}
+  {%- elif social_image is starting_with(pat="/") %}
+    {%- set social_image_url = get_url(path=social_image) %}
+  {%- else %}
+    {%- set clean_image = social_image | replace(from="./", to="") %}
+    {%- set img_path = colocated_path ~ clean_image if colocated_path else clean_image %}
+    {%- set resized = resize_image(path=img_path, width=1200, height=630, op="fit", format="jpg", quality=85) %}
+    {%- set social_image_url = resized.url %}
+    {%- set social_image_width = resized.width %}
+    {%- set social_image_height = resized.height %}
+  {%- endif %}
+{%- endif %}
 
 {%- if page_date %}
 {%- set created_date = page_date | date(format="%Y-%m-%dT%H:%M:%S%:z") %}
@@ -99,7 +120,12 @@
 
 {%- if config.extra.opengraph %}
   <meta name="twitter:card" content="summary_large_image">
-  {%- if page_images %}
+  {%- if social_image_url %}
+    <meta name="twitter:image" content="{{ social_image_url | safe }}">
+    {%- if social_image_alt %}
+    <meta name="twitter:image:alt" content="{{ social_image_alt }}">
+    {%- endif %}
+  {%- elif page_images %}
     {%- for image in page_images %}
       <meta name="twitter:image" content="{{ get_url(path=image) | safe }}">
     {%- endfor %}
@@ -118,7 +144,17 @@
   <meta property="og:type" content="{{ type }}">
   <meta property="og:url" content="{{ page_url | safe }}">
 
-  {%- if page_images %}
+  {%- if social_image_url %}
+    <meta property="og:image" content="{{ social_image_url | safe }}">
+    <meta property="og:image:secure_url" content="{{ social_image_url | safe }}">
+    {%- if social_image_width and social_image_height %}
+    <meta property="og:image:width" content="{{ social_image_width }}">
+    <meta property="og:image:height" content="{{ social_image_height }}">
+    {%- endif %}
+    {%- if social_image_alt %}
+    <meta property="og:image:alt" content="{{ social_image_alt }}">
+    {%- endif %}
+  {%- elif page_images %}
     {%- for image in page_images %}
       <meta property="og:image" content="{{ get_url(path=image) | safe }}">
     {%- endfor %}
@@ -175,7 +211,9 @@
       "headline": {{ title | json_encode | safe }},
       "description": {{ description | json_encode | safe }},
       "wordCount": {{ page.word_count }},
-      {%- if page_images %}
+      {%- if social_image_url %}
+      "image": {{ social_image_url | json_encode | safe }},
+      {%- elif page_images %}
       "image": {{ get_url(path=page_images | first) | json_encode | safe }},
       {%- endif %}
       {%- if page_date %}

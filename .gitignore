@@ -1,6 +1,7 @@
 ### Zola ###
 /public/
 /themes/
+/static/processed_images/
 
 ### macOS ###
 .DS_Store
