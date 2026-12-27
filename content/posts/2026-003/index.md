@@ -27,6 +27,8 @@ Provavelmente, você que lê esta história lembrou-se de uma outra semelhante: 
 
 Neste conto, como nas [histórias de super-heróis](https://pt.wikipedia.org/wiki/What_If...%3F), encontramos um momento no tempo em que uma escolha diferente cria um universo completamente diferente do original, uma nova linha do tempo,  de forma que todas as possibilidades formam o multiverso.
 
+<!-- more -->
+
 Na nossa história uma das prostitutas ficou atônita; nada disse enquanto pensava em seu direito sobre a criança.
 
 — Ele não será nem meu nem teu; dividi-o! 
