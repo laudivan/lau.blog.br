@@ -8,6 +8,9 @@ path = "posts/2019/001"
 [taxonomies]
 tags = ["Poesia", "SaúdeMental", "Depressão", "JogosDePalavras"]
 categories = ["Poemas"]
+
+[extra]
+social_image = "2026-09-25_screaming.png"
 +++
 A alma mente
 

@@ -8,6 +8,9 @@ path = "posts/2019/002"
 [taxonomies]
 tags = ["Poesia", "Mitologia", "Ícaro", "Inspiração", "Empatia"]
 categories = ["Poemas"]
+
+[extra]
+social_image = ""
 +++
 Não, não foi uma única vez
 

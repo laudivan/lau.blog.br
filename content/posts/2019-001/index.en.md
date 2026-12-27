@@ -8,6 +8,9 @@ path = "en/posts/2019/001"
 [taxonomies]
 tags = ["Poetry", "Mental Health", "Depression", "Wordplay"]
 categories = ["Poems"]
+
+[extra]
+social_image = "2026-09-25_screaming.png"
 +++
 The soul lies
 

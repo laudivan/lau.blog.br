@@ -7,6 +7,9 @@ path = "en/posts/2026/003"
 [taxonomies]
 tags = ["tolerance"]
 categories = ["Articles", "Chronicles"]
+
+[extra]
+social_image = "2026-09-25_a_boy.png"
 +++
     
 It had not been long since the young man had ascended the throne he inherited from his father. When consulted by the Creator, his desire was but one: understanding to govern and serve the people by discerning between good and evil. However, he would soon face his first test.

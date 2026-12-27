@@ -7,6 +7,9 @@ path = "posts/2026/003"
 [taxonomies]
 tags = ["tolerância"]
 categories = ["Artigos", "Crônicas"]
+
+[extra]
+social_image = "2026-09-25_a_boy.png"
 +++
 Não fazia muito tempo que aquele jovem assumira o trono que herdara de seu pai. Consultado pelo criador, seu desejo era um só: entendimento para governar e servir ao povo discernindo o bem e o mal. Porém, logo passaria pelo seu primeiro teste.
 
