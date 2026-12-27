@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "b188a00913ccb5b9",
+        "id": "ed1af9bf92c19615",
         "type": "tabs",
         "children": [
           {
-            "id": "84daac580ff6749c",
+            "id": "be5bae6a8a227a39",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "README.md",
-                "mode": "preview",
-                "source": true
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Nova aba"
             }
           }
         ]
@@ -41,7 +37,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorador de arquivos"
@@ -183,7 +181,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -191,15 +189,52 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "switcher:Abrir a troca rápida": false,
       "graph:Abrir visualização em gráfico": false,
       "canvas:Criar novo canvas": false,
       "daily-notes:Abrir a nota de hoje": false,
       "templates:Inserir modelo": false,
-      "command-palette:Abrir paleta de comandos": false
+      "command-palette:Abrir paleta de comandos": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "b990f183d96cdcea",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "content/pt/posts/2026/QueACriancaViva.md",
+    "content/pt/posts/2026/PorUmMundoMaisSocial.md",
+    "content/pt/posts/2026/MinhaParditude.md",
+    "content/pt/posts/2025/UmAleijadoCorrendoUmaMaratona.md",
+    "content/pt/posts/2019/OSonhoDeIcaro.md",
+    "content/pt/posts/2019/Depressao.md",
+    "content/pt/posts/2018/EuSouUmDemolay.md",
+    "content/pt/posts/2018/AoPastorComCarinho.md",
+    "content/pt/posts/2017/UmTempoParaMim.md",
+    "content/pt/posts/2016/TenhoQueIrALua.md",
+    "content/pt/posts/2016/FaltaEncantamento.md",
+    "content/pt/posts/2026",
+    "content/pt/posts/2025",
+    "content/pt/posts/2019",
+    "content/pt/posts/2018",
+    "content/pt/posts/2017",
+    "content/pt/posts/2016",
+    "content/pt/posts",
+    "content/pt",
+    "content/en/posts/2026/MyParditude.md",
+    "content/en/posts/2026/LetTheChildLive.md",
+    "content/en/posts/2026/ForATrulySocialWorld.md",
+    "content/en/posts/2025/ACrippleRunningAMarathon.md",
+    "content/en/posts/2019/TheDreamOfIcarus.md",
+    "content/en/posts/2019/Depression.md",
+    "content/en/posts/2018/ToThePastorWithLove.md",
+    "content/en/posts/2018/IAmADemolay.md",
+    "content/en/posts/2017/TimeForMyself.md",
+    "content/en/posts/2016/WeLackEnchantment.md",
+    "content/en/posts/2016/IHaveToGoToTheMoon.md",
+    "content/en/posts/2026",
+    "content/en/posts/2025",
+    "content/posts/2026/_index.md",
+    "content/posts/2025/_index.md",
+    "content/posts/2019/_index.md",
+    "content/posts/2018/_index.md"
+  ]
 }
