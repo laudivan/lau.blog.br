@@ -13,6 +13,8 @@ categories = ["Chronicles"]
 
 So I arrived there, at that temple whose floor was packed dirt, the seats were old school chairs, and the ceiling was the starry sky — certainly, there are no paintings or stained glass in the World that surpass that setting. My "beginning" of the Christian walk happened there, at the Tabuleiro Church; a remote neighborhood, unassisted and full of stories of violence. The pastor, a short potbellied man with a striking mustache and an out-of-tune voice, in whose resume he liked to emphasize the experience of having been a shepherd of real sheep.
 
+<!-- more -->
+
 The heart wanted nothing else: my first love there was watered by edifying stories, of deliverance and healing in various forms, some of which I want to share with you reading this. In this church, every Saturday night, there is a prayer meeting which I, after some time as a new convert, decided to attend.
 
 These meetings were held at the back of the temple, in a simple little house that later gave way to more space for chairs and a mezzanine. There, one could feel the human warmth, the closeness with the brothers. Laughter was common, especially when some lazier or tired brother fell asleep.

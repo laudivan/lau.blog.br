@@ -6,10 +6,13 @@ path = "en/posts/2025/001"
 
 [taxonomies]
 tags = ["depression", "disabilities", "will"]
+
+[extra]
+social_image = "./2026-09-25_crazy_head.png"
 +++
 It is difficult to explain why I cannot accomplish certain things under the emotional roller-coaster of depression. It is common to receive criticism like "how did you lose that opportunity?!" or empty motivational advice such as "just push yourself and you’ll do it".
 
-There is no point in explaining. The truth is that most people do not know how to deal with emotions—not their own, and certainly not other people's. All they want is to end the conversation.
+There is no point in explaining. <!-- more --> The truth is that most people do not know how to deal with emotions—not their own, and certainly not other people's. All they want is to end the conversation.
 
 The problem is that depression is a disability as incapacitating as any other. I have learned that it is, practically speaking, a **deficiency of the will**.
 

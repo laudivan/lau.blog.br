@@ -7,10 +7,13 @@ path = "posts/2025/001"
 [taxonomies]
 tags = ["depressão", "vontade"]
 categories = ["Artigos"]
+
+[extra]
+social_image = "./2026-09-25_crazy_head.png"
 +++
 É difícil explicar por que não consigo realizar certas coisas sob o efeito da montanha-russa da depressão. O comum é receber críticas como "como você perdeu essa oportunidade?!" ou conselhos motivacionais vazios do tipo "é só fazer força que você consegue".
 
-Não adianta explicar. A verdade é que a maioria das pessoas não sabe lidar com emoções — nem com as próprias, muito menos com as dos outros. O que elas querem é encerrar o assunto.
+Não adianta explicar. <!-- more --> A verdade é que a maioria das pessoas não sabe lidar com emoções — nem com as próprias, muito menos com as dos outros. O que elas querem é encerrar o assunto.
 
 O problema é que a depressão é uma deficiência tão incapacitante quanto qualquer outra. Aprendi que ela é, na prática, uma **deficiência da vontade**.
 

@@ -10,7 +10,7 @@ tags = ["Poesia", "Mitologia", "Ícaro", "Inspiração", "Empatia"]
 categories = ["Poemas"]
 
 [extra]
-social_image = ""
+social_image = "2026-09-25_angel.png"
 +++
 Não, não foi uma única vez
 

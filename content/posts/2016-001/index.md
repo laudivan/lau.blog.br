@@ -8,8 +8,14 @@ path = "posts/2016/001"
 [taxonomies]
 tags = ["Paternidade", "Reflexão", "Infância", "Sonhos", "Randy Pausch"]
 categories = ["Crônicas"]
+
+[extra]
+social_image = "2026-09-25_beautiful_boy.png"
+
 +++
 Olá, pessoas! Como vão? Quero compartilhar uma pequena experiência com vocês, um daqueles não raros momentos de sabedoria infantil.
+
+<!-- more -->
 
 Hoje meu filho de 5 anos não pôde ir à escola por estar um pouco adoentado. Nada demais, amanheceu com o nariz entupido e resolvemos deixá-lo repousar.
 

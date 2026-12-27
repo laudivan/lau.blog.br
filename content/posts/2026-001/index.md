@@ -7,12 +7,17 @@ path = "posts/2026/001"
 [taxonomies]
 tags = ["parditude", "identidade", "preconceito"]
 categories = ["Artigos"]
+
+[extra]
+social_image = "image_c5f8162e.jpeg"
 +++
 Entrei receioso na sala de heteroidentificação. Passara os meses que antecederam a esse momento conversando com todo mundo que pude: militantes políticos; profissionais do direito; até um sociólogo e uma antropóloga.  Precisava de ajuda para passar no concurso e estava disposto a reivindicar um direito, porém temia cometer uma injustiça. À frente três pessoas  avaliariam a minha declaração: uma senhora branca de olhar sereno e compassivo e um falar doce, quase maternal; um homem de meia idade de pele morena (semelhante à minha) de fenótipo negro característico; e uma mulher mais nova e com traços negros também marcantes. Foram auxiliados por uma moça que me atendeu e orientou, um rapaz filmava tudo e uma terceira pessoa anotava a ata. Todos me fitavam durante todo o processo. 
 
 Apesar de sentir algum desconforto com aquela situação, o clima era descontraído e seriedade com que conduziam o processo não me negava o tratamento cortês.
 
 A senhora foi quem iniciou a avaliação: "Senhor Laudivan, o senhor se auto-declara negro"? 
+
+<!-- more -->
 
 _"Negro?!! Não havia essa opção no formulário de inscrição! Lá só havia as opções para branco, preto, pardo, indígena, amarelo. Não negro"_, pensei. Como deveria responder? Escolhi, sem nenhuma certeza, reforçar o que marquei: "Não, eu me declaro pardo". 
 

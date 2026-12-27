@@ -8,6 +8,9 @@ path = "posts/2017/001"
 [taxonomies]
 tags = ["Espiritualidade", "Autoconhecimento", "Reflexão", "Rótulos", "Maçonaria"]
 categories = ["Crônicas"]
+
+[extra]
+social_image = "2026-09-25_aprendiz.png"
 +++
 Participei recentemente de uma reunião onde homens dedicados à promoção do bem-estar geral aconselhavam seu presidente, cuja cabeça pesava, preocupada por diversas questões importantes. Apesar de ter sido um momento especial, chamou-me a atenção um destes conselheiros por sua percepção descontraída e livre sobre os diversos problemas apresentados.
 
@@ -16,6 +19,8 @@ Posteriormente, enquanto muitos dedicavam-se ao vinho e à gula, eu continuei a 
 — Não provarás da carne, meu irmão? — interpelou-me o conselheiro.
 
 — Não como carne, sou vegetariano.
+
+<!-- more -->
 
 Não queria tecer uma explicação tão completa quanto normalmente faço, então recorri ao rótulo, mesmo que ele não explique direito — na verdade, não me considero vegetariano, mas também não como carne.
 

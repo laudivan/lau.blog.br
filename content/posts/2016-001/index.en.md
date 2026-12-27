@@ -8,8 +8,13 @@ path = "en/posts/2016/001"
 [taxonomies]
 tags = ["Fatherhood", "Reflection", "Childhood", "Dreams", "Randy Pausch"]
 categories = ["Chronicles"]
+
+[extra]
+social_image = "2026-09-25_beautiful_boy.png"
 +++
 Hello, everyone! How are you doing? I want to share a small experience with you, one of those not-so-rare moments of childhood wisdom.
+
+<!-- more -->
 
 Today my 5-year-old son couldn't go to school because he was feeling a bit under the weather. Nothing serious, he just woke up with a stuffy nose, so we decided to let him rest.
 

@@ -19,6 +19,8 @@ Unfortunately, I was prevented from being initiated for reasons beyond my contro
 
 Since then, I have dreamed of being a DeMolay.
 
+<!-- more -->
+
 A lot of time passed and, one week after being initiated as a Mason, I heard about the proposal to found a chapter of the Order of DeMolay in my city.
 
 Little by little, I learned more and more about this wonderful School of Leaders, participated in events, and accompanied 3 young men from Sobradinho to the weekly meetings of the Casa Nova Chapter, until our lodge managed to install the Guardiões Templários do Grande Lago (Guardians Templar of the Great Lake) Chapter.

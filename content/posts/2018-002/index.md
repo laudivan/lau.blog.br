@@ -19,6 +19,8 @@ Infelizmente, fui impedido de ser iniciado por razões que fugiam ao meu control
 
 Desde então, sonho em ser um DeMolay.
 
+<!-- more -->
+
 Muito tempo se passou e, uma semana após ser iniciado maçom, soube da proposta de fundarmos um capítulo da Ordem DeMolay em minha cidade.
 
 Aos poucos, fui sabendo mais e mais desta maravilhosa Escola de Líderes, participei de eventos e acompanhei 3 jovens de Sobradinho às reuniões semanais do Capítulo Casa Nova, até que a nossa loja conseguiu instalar o Capítulo Guardiões Templários do Grande Lago.

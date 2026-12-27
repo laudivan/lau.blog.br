@@ -8,6 +8,9 @@ path = "en/posts/2017/001"
 [taxonomies]
 tags = ["Spirituality", "Self-Knowledge", "Reflection", "Labels", "Freemasonry"]
 categories = ["Chronicles"]
+
+[extra]
+social_image = "2026-09-25_aprendiz.png"
 +++
 I recently attended a meeting where men dedicated to promoting the general welfare were advising their president, whose head hung heavy, weighed down by various important issues. Although it was a special moment, one of these counselors caught my attention with his relaxed and free-spirited perspective on the various problems presented.
 
@@ -16,6 +19,8 @@ Later, while many dedicated themselves to wine and gluttony, I continued to obse
 — Will you not partake of the meat, my brother? — the counselor interjected.
 
 — I don't eat meat; I'm a vegetarian.
+
+<!-- more -->
 
 I didn't want to weave an explanation as complete as I usually do, so I resorted to the label, even if it doesn't quite explain it right — in truth, I don't consider myself a vegetarian, but I don't eat meat either.
 
