@@ -1,0 +1,50 @@
+{%- extends "base.html" %}
+
+{%- block seo -%}
+  {{- super() }}
+
+  {%- if config.title %}
+    {%- set title = config.title %}
+  {%- else %}
+    {%- set title = "" %}
+  {%- endif %}
+
+  {%- if config.description and title %}
+    {%- set title_addition = title_separator ~ config.description %}
+  {%- elif config.description %}
+    {%- set title_addition = config.description %}
+  {%- else %}
+    {%- set title_addition = "" %}
+  {%- endif %}
+
+  {{<seo config section current_url current_path title title_addition is_home={true} />}}
+{%- endblock seo %}
+
+{%- block content %}
+{%- if section.content %}
+<div class="site-intro">
+  {{ section.content | safe }}
+</div>
+{%- endif %}
+<div class="pages">
+  {%- set pages = paginator.pages if paginator is defined else section.pages %}
+  {%- for page in pages %}
+    {{<page_in_list page config />}}
+  {%- endfor %}
+</div>
+{%- if paginator is defined and paginator.total_pages > 1 %}
+<div class="pagination">
+  {%- set prev_label = "Previous" if lang == "en" else "Anterior" -%}
+  {%- set next_label = "Next" if lang == "en" else "Próxima" -%}
+  {%- if paginator.previous %}
+  <a href="{{ paginator.previous | safe }}" class="previous-page">&lt;-- {{ prev_label }}</a>
+  {%- else %}
+  <span class="previous-page">&lt;-- {{ prev_label }}</span>
+  {%- endif -%}{%- if paginator.next %}
+  <a href="{{ paginator.next | safe }}" class="next-page">{{ next_label }} --&gt;</a>
+  {%- else %}
+  <span class="next-page">{{ next_label }} --&gt;</span>
+  {%- endif %}
+</div>
+{%- endif -%}
+{%- endblock %}

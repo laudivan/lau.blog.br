@@ -1,0 +1,13 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="{{ get_url(path="/icon.svg") | safe }}">
+<link rel="icon" href="{{ get_url(path="/favicon.ico") | safe }}" sizes="any">
+<link rel="apple-touch-icon" href="{{ get_url(path="/apple-touch-icon-512x512.png") | safe }}">
+{%- if config.extra.verification.yandex %}
+<meta name="yandex-verification" content="{{ config.extra.verification.yandex }}">
+{%- endif %}
+{% if config.generate_feeds %}{% for feed in config.feed_filenames %}{% set kind = "rss" if feed is ending_with(pat="rss.xml") else "atom" %}<link rel="alternate" type="application/{{ kind }}+xml" title="{{ "RSS" if kind == "rss" else "Atom" }} feed" href="{{ get_url(path=feed, lang=lang) | safe }}">{% endfor %}{% endif %}
+{% include "partials/head/css.html" -%}
+{% include "partials/head/theme-colors.html" -%}
+{% include "partials/head/js.html" -%}
+{% include "partials/head/google-analytics.html" -%}

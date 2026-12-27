@@ -1,0 +1,32 @@
+{%- set default_socials = [
+  {"platform": "email", "url": "mailto:", "icon": "mail"},
+  {"platform": "facebook", "url": "https://www.facebook.com/", "icon": "facebook"},
+  {"platform": "github", "url": "https://github.com/", "icon": "github-circled"},
+  {"platform": "instagram", "url": "https://instagram.com/", "icon": "instagram"},
+  {"platform": "linkedin", "url": "https://www.linkedin.com/in/", "icon": "linkedin"},
+  {"platform": "pinterest", "url": "https://www.pinterest.com/", "icon": "pinterest"},
+  {"platform": "keyoxide", "url": "https://keyoxide.org/", "icon": "key"},
+  {"platform": "feed", "url": "atom.xml", "icon": "rss"},
+  {"platform": "twitter", "url": "https://www.twitter.com/", "icon": "twitter"},
+  {"platform": "stackoverflow", "url": "https://stackoverflow.com/", "icon": "stackoverflow"},
+  {"platform": "youtube", "url": "https://youtube.com/", "icon": "youtube"},
+  {"platform": "telegram", "url": "https://t.me/", "icon": "telegram"}
+] -%}
+{%- set socials = load_data(path="data/socials.yml", required=false) or default_socials -%}
+{%- set socials = socials | group_by(attribute="platform") -%}
+<div class="social-icons">
+{%- for link in config.extra.social_links -%}
+  {%- if link.platform == "mastodon" and link.user_id -%}
+    <a href="https://mastodon.social/{{ link.user_id | safe }}" rel="me noopener noreferrer" target="_blank" aria-label="Mastodon" title="Mastodon">
+      <svg class="social-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.327 8.566c0-4.339-2.843-5.61-2.843-5.61-1.433-.658-3.894-.935-6.451-.956h-.063c-2.557.021-5.016.298-6.45.956 0 0-2.843 1.272-2.843 5.61 0 .993-.019 2.181.012 3.441.103 4.243.778 8.425 4.701 9.463 1.809.479 3.362.579 4.612.51 2.268-.126 3.541-.809 3.541-.809l-.075-1.646s-1.621.511-3.441.449c-1.804-.062-3.707-.194-3.999-2.409a4.523 4.523 0 0 1-.04-.621s1.77.433 4.014.536c1.372.063 2.658-.08 3.965-.236 2.506-.299 4.688-1.843 4.962-3.254.434-2.223.398-5.424.398-5.424zm-3.353 5.59h-2.081V9.057c0-1.075-.452-1.62-1.357-1.62-1 0-1.501.647-1.501 1.927v2.791h-2.069V9.364c0-1.28-.501-1.927-1.502-1.927-.905 0-1.357.546-1.357 1.62v5.099H6.026V8.903c0-1.074.273-1.927.823-2.558.566-.631 1.307-.955 2.228-.955 1.065 0 1.872.409 2.405 1.228l.518.869.519-.869c.533-.819 1.34-1.228 2.405-1.228.92 0 1.662.324 2.228.955.55.631.822 1.484.822 2.558v5.253z"/></svg>
+    </a>
+  {%- elif link.platform == "matrix" and link.user_id -%}
+    <a href="https://matrix.to/#/{{ link.user_id | safe }}" rel="noopener noreferrer" target="_blank" aria-label="Matrix" title="Matrix">
+      <svg class="social-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M.632.55v22.9H2.28V24H0V0h2.28v.55zm7.043 7.26v1.157h.033c.309-.443.683-.784 1.117-1.024.433-.245.936-.365 1.5-.365.54 0 1.033.107 1.481.314.448.208.785.582 1.02 1.108.254-.374.6-.706 1.034-.992.434-.287.95-.43 1.546-.43.453 0 .872.056 1.26.167.388.11.716.286.993.53.276.245.489.559.646.951.152.392.23.863.23 1.417v5.728h-2.349V11.52c0-.286-.01-.559-.032-.812a1.755 1.755 0 0 0-.18-.66 1.106 1.106 0 0 0-.438-.448c-.194-.11-.457-.166-.785-.166-.332 0-.6.064-.803.189a1.38 1.38 0 0 0-.48.499 1.946 1.946 0 0 0-.231.696 5.56 5.56 0 0 0-.06.785v4.768h-2.35v-4.8c0-.254-.004-.503-.018-.752a2.074 2.074 0 0 0-.143-.688 1.052 1.052 0 0 0-.415-.503c-.194-.125-.476-.19-.854-.19-.111 0-.259.024-.439.074-.18.051-.36.143-.53.282-.171.138-.319.337-.439.595-.12.259-.18.6-.18 1.02v4.966H5.46V7.81zm15.693 15.64V.55H21.72V0H24v24h-2.28v-.55z"/></svg>
+    </a>
+  {%- elif link.user_id and link.platform in socials -%}
+    {%- set social = socials[link.platform] | first %}
+    <a href="{% if link.platform != 'feed' %}{{ social.url ~ link.user_id }}{% else %}{{ get_url(path=social.url, lang=lang) | safe }}{% endif %}" aria-label="{{ link.platform }}" title="{{ link.platform }}"><i class="svg-icon icon-{{ social.icon }}" aria-hidden="true"></i></a>
+  {%- endif -%}
+{%- endfor -%}
+</div>

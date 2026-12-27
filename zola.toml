@@ -1,0 +1,85 @@
+# Zola configuration for lau.blog.br (theme: Hacker)
+base_url = "https://lau.blog.br"
+title = "∼{l4u}.blog.br"
+description = "Um lugar para meus pensamentos, realizações e mais..."
+author = "Laudivan Almeida"
+theme = "hacker"
+default_language = "pt"
+
+compile_sass = true
+minify_html = true
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+feed_limit = 50
+build_search_index = false
+
+taxonomies = [
+  { name = "categories", feed = true },
+  { name = "tags", feed = true },
+]
+
+[languages.en]
+title = "∼{l4u}.blog.br"
+description = "A place for my thoughts, achievements and more..."
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+taxonomies = [
+  { name = "categories", feed = true },
+  { name = "tags", feed = true },
+]
+
+[markdown]
+bottom_footnotes = true
+render_emoji = true
+
+[markdown.highlighting]
+theme = "dark-plus"
+
+[extra]
+title_separator = "|"
+logo = "/icon.svg"
+google_analytics = "G-MP0WQ14YRL"
+language_code = "pt-BR"
+opengraph = true
+timezone = "UTC"
+timeformat = "%Y-%m-%d"
+edit_page = true
+simplified_tags = false
+monitor = false
+
+menu = [
+  { url = "/categories", name = "Categorias" },
+  { url = "/tags", name = "Tags" },
+]
+
+social_links = [
+  { platform = "github", user_id = "laudivan" },
+  { platform = "mastodon", user_id = "@l4u" },
+  { platform = "matrix", user_id = "@laudivan:fedora.im" },
+  { platform = "feed", user_id = true },
+]
+
+[extra.menus]
+pt = [
+  { url = "/categories", name = "Categorias" },
+  { url = "/tags", name = "Tags" },
+]
+en = [
+  { url = "/categories", name = "Categories" },
+  { url = "/tags", name = "Tags" },
+]
+
+[extra.github]
+username = "laudivan"
+repo = "lau.blog.br"
+branch = "publish"
+
+[extra.verification]
+yandex = "f5a75c627a53006e"
+
+[extra.bio]
+links = [
+  "https://github.com/laudivan",
+  "https://mastodon.social/@l4u",
+  "https://matrix.to/#/@laudivan:fedora.im",
+]

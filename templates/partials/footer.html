@@ -1,0 +1,17 @@
+{%- include "partials/svg-icons.html" -%}
+{%- if page is defined and page.extra.pgp_key_enabled and config.extra.pgp_key %}
+<p class="pgp-key">
+  <a href="{{ config.extra.pgp_key.url }}">PGP:
+    <code>{{ config.extra.pgp_key.fingerprint }}</code>
+  </a>
+</p>
+{%- endif -%}
+{%- set current_date = now() | date(format="%Y") -%}
+{%- set section = get_section(path="posts/_index.md", lang=lang, allow_missing=true) -%}
+{%- set earliest_post = section.pages | last if section else none -%}
+{%- if earliest_post and earliest_post.date -%}
+{%- set earliest_date = earliest_post.date | date(format="%Y") -%}
+{%- else -%}
+{%- set earliest_date = current_date -%}
+{%- endif %}
+<span class="copyright">&copy; {{ earliest_date }}{% if earliest_date != current_date %} - {{ current_date }}{% endif %}{% if config.author %} {{ config.author }}{% endif %}</span>

@@ -1,0 +1,15 @@
+<nav id="navbar">
+  {%- set localized_menu = config.extra.menus[lang] | default(value=config.extra.menu) -%}
+  {%- for item in localized_menu %}
+  <a href="{{ get_url(path=item.url, lang=lang, trailing_slash=true) | safe }}" class="btn">{{ item.name }}</a>
+  {%- endfor %}
+  {%- set target_lang = "pt" if lang == "en" else "en" -%}
+  {%- set target_label = "🇧🇷 PT" if lang == "en" else "🇺🇸 EN" -%}
+  {%- set matching_translations = [tr.permalink for tr in page.translations if tr.lang == target_lang] if page is defined and page.translations else [] -%}
+  {%- set target_url = matching_translations | first if matching_translations | length > 0 else get_url(path="/", lang=target_lang, trailing_slash=true) -%}
+  <a href="{{ target_url | safe }}" class="btn">{{ target_label }}</a>
+  {%- set github = config.extra | get(key="github", default={}) %}
+  {%- if github.username %}
+  <a href="{{ 'https://github.com/' ~ github.username | safe }}" class="btn btn-github"><span class="icon"></span>GitHub</a>
+  {%- endif %}
+</nav>

@@ -1,0 +1,19 @@
+{%- component youtube(id, title="YouTube video", autoplay=false, mute=false) -%}
+{%- set query = "" -%}
+{%- if autoplay and mute -%}
+  {%- set query = "?autoplay=1&mute=1" -%}
+{%- elif autoplay -%}
+  {%- set query = "?autoplay=1" -%}
+{%- elif mute -%}
+  {%- set query = "?mute=1" -%}
+{%- endif -%}
+<div class="youtube-embed">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/{{ id }}{{ query | safe }}"
+    title="{{ title }}"
+    loading="lazy"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen
+  ></iframe>
+</div>
+{%- endcomponent youtube %}
