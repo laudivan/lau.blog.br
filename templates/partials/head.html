@@ -7,7 +7,9 @@
 <meta name="yandex-verification" content="{{ config.extra.verification.yandex }}">
 {%- endif %}
 {% if config.generate_feeds %}{% for feed in config.feed_filenames %}{% set kind = "rss" if feed is ending_with(pat="rss.xml") else "atom" %}<link rel="alternate" type="application/{{ kind }}+xml" title="{{ "RSS" if kind == "rss" else "Atom" }} feed" href="{{ get_url(path=feed, lang=lang) | safe }}">{% endfor %}{% endif %}
-{% include "partials/head/css.html" -%}
-{% include "partials/head/theme-colors.html" -%}
-{% include "partials/head/js.html" -%}
-{% include "partials/head/google-analytics.html" -%}
+{% include "partials/head/css.html" %}
+{# include "partials/head/theme-colors.html" #}
+{# include "partials/head/js.html" #}
+{# include "partials/head/google-analytics.html" #}
+{% include "partials/head/social_image.html" %}
+{% include "partials/head/fediversocreator.html" %}
