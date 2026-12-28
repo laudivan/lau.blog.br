@@ -12,7 +12,7 @@ categories = ["Poemas"]
 [extra]
 social_image = "2026-09-25_angel.png"
 +++
-_Resposta do meu querido irmão maçom, Fernando Muniz ao [O Sonho de Ícaro](../2019-002/index.md)_
+_Resposta do meu querido irmão maçom, Fernando Muniz ao [O Sonho de Ícaro](/posts/2019-002/index.md)_
 \
 Ícaro, fique mais um pouco
 \

@@ -12,7 +12,7 @@ categories = ["Poems"]
 [extra]
 social_image = "2026-09-25_angel.png"
 +++
-_A response from my dear Masonic brother, Fernando Muniz, to [The Dream of Icarus](../2019-002/index.md)_
+_A response from my dear Masonic brother, Fernando Muniz, to [The Dream of Icarus](/posts/2019-002/index.md)_
 \
 Icarus, stay a little longer
 \
