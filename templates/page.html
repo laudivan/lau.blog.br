@@ -25,7 +25,7 @@
     {%- set type = "website" %}
   {%- endif %}
 
-  {{<seo config page current_url current_path title title_addition description type is_page={true} />}}
+  {{<seo config page current_url current_path title title_addition description type is_page={true} lang />}}
 {% endblock seo %}
 
 {%- block content %}
@@ -64,6 +64,9 @@
     <time class="page-time smaller" datetime="{{ page.date | date(format="%Y-%m-%dT%H:%M:%S%:z") }}">
       {{<page_timestamp page config />}}
     </time>
+    {%- endif %}
+    {%- if page.authors and page.authors | length > 0 %}
+    <span class="smaller"> — {{ "By" if lang == "en" else "Por" }} {{ page.authors | join(sep=", ") }}</span>
     {%- endif %}
   </div>
   {%- endif %}

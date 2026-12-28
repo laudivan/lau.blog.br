@@ -1,11 +1,13 @@
 +++
-title = "My Pardidute"
+title = "My Parditude"
 date = 2026-03-01T15:00:12-03:00
 draft = false
+authors = ["Laudivan Almeida"]
 path = "en/posts/2026/001"
 
 [taxonomies]
-tags = ["pardidute", "identity", "prejudice"]
+tags = ["parditude", "identity", "prejudice"]
+categories = ["Articles"]
 
 [extra]
 social_image = "image_c5f8162e.jpeg"
@@ -13,6 +15,8 @@ social_image = "image_c5f8162e.jpeg"
 I entered the hetero-identification room with trepidation. I had spent the months leading up to this moment talking to everyone I could: political activists, legal professionals, even a sociologist and an anthropologist. I needed help to pass the civil service exam and was willing to claim a right, yet I feared committing an injustice. Ahead of me, three people would evaluate my declaration: a white woman with a serene, compassionate gaze and a sweet, almost maternal way of speaking; a middle-aged man with brown skin (similar to mine) and a characteristic Black phenotype; and a younger woman with equally striking Black features. They were assisted by a young woman who greeted and guided me, a young man filming everything, and a third person recording the minutes. They all stared at me throughout the process.
 
 Despite feeling some discomfort with the situation, the atmosphere was relaxed, and the seriousness with which they conducted the process did not deny me courteous treatment. The woman was the one who began the evaluation: "Mr. Laudivan, do you self-declare as Black?"
+
+<!-- more -->
 
 "Black?!! There was no such option on the registration form! There were only options for white, black (preto), brown (pardo), indigenous, yellow. Not Black," I thought. How should I respond? I chose, without any certainty, to reinforce what I had marked: "No, I declare myself as pardo."
 
@@ -38,6 +42,6 @@ I remembered so many other situations, some recent, some not so much, some harsh
 
 DNA testing points to Black ancestors from Northwest Africa; researching family history to build my genealogical tree shows that Sephardic Jews also composed my family while fleeing the Catholic Inquisition alongside Muslim Arabs; and that a Native American great-grandmother was hunted in the woods and forced to marry a grandson of Europeans.
 
-Today I know that exam boards are incapable of understanding the complexity of my identity; that parts of identity movements want me as an activist, yet do not accept that my suffering is also the result of various injustices, including racial ones, because despite not being white, I am not "black enough." Fortunately, there are those who think differently and also suffer for it, such as Beatriz Bueno and her multi-racial anti-racist struggle and her academic project for the conceptualization of **pardidute**.
+Today I know that exam boards are incapable of understanding the complexity of my identity; that parts of identity movements want me as an activist, yet do not accept that my suffering is also the result of various injustices, including racial ones, because despite not being white, I am not "black enough." Fortunately, there are those who think differently and also suffer for it, such as Beatriz Bueno and her multi-racial anti-racist struggle and her academic project for the conceptualization of **parditude**.
 
-Now I know that I am all of this and much more: I am hybrid; diverse; neurodiverse. A "mestiço" of everything the Brazilian person is; a citizen of the World in skin, blood, culture, and mind. Therefore, if you need a name to classify me, I warn you that there isn't one that encompasses the entire reality of my Being. Let it be, then: **PARDIDUTE**.
+Now I know that I am all of this and much more: I am hybrid; diverse; neurodiverse. A "mestiço" of everything the Brazilian person is; a citizen of the World in skin, blood, culture, and mind. Therefore, if you need a name to classify me, I warn you that there isn't one that encompasses the entire reality of my Being. Let it be, then: **PARDITUDE**.

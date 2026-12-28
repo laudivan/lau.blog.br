@@ -2,6 +2,7 @@
 title = "Um aleijado correndo maratona"
 date = 2025-12-28T15:08:12-03:00
 draft = false
+authors = ["Laudivan Almeida"]
 path = "posts/2025/001"
 
 [taxonomies]
@@ -9,7 +10,7 @@ tags = ["depressão", "vontade"]
 categories = ["Artigos"]
 
 [extra]
-social_image = "./2026-09-25_crazy_head.png"
+social_image = "2026-09-25_crazy_head.png"
 +++
 É difícil explicar por que não consigo realizar certas coisas sob o efeito da montanha-russa da depressão. O comum é receber críticas como "como você perdeu essa oportunidade?!" ou conselhos motivacionais vazios do tipo "é só fazer força que você consegue".
 

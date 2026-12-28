@@ -2,6 +2,7 @@
 title = "Let the child live!"
 date = 2026-05-11T18:54:12-03:00
 draft = false
+authors = ["Laudivan Almeida"]
 path = "en/posts/2026/003"
 
 [taxonomies]
@@ -11,7 +12,6 @@ categories = ["Articles", "Chronicles"]
 [extra]
 social_image = "2026-09-25_a_boy.png"
 +++
-    
 It had not been long since the young man had ascended the throne he inherited from his father. When consulted by the Creator, his desire was but one: understanding to govern and serve the people by discerning between good and evil. However, he would soon face his first test.
 
 Two prostitutes, who lived together, burst into the royal hall, prostrating themselves before the king.
@@ -27,6 +27,8 @@ The young king meditated patiently while listening to the exchange of accusation
 Likely, you reading this story remembered a similar one: the biblical tale that tells [how the young King Solomon became famous for his wisdom and admired by all](https://www.kingjamesbibleonline.org/1-Kings-Chapter-3/).
 
 In this tale, as in [superhero stories](https://en.wikipedia.org/wiki/What_If...%3F_(TV_series)), we find a moment in time where a different choice creates a universe completely divergent from the original—a new timeline where all possibilities form the multiverse.
+
+<!-- more -->
 
 In our story, one of the prostitutes stood stunned; she said nothing while she contemplated her right to the child.
 

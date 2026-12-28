@@ -2,6 +2,7 @@
 title = "Minha Parditude"
 date = 2026-03-01T15:00:12-03:00
 draft = false
+authors = ["Laudivan Almeida"]
 path = "posts/2026/001"
 
 [taxonomies]
@@ -42,6 +43,6 @@ Lembrei-me de tantas outras situações, algumas mais recentes outras nem tanto,
 
 O exame de DNA aponta ancestrais negros do noroeste africano; pesquisando histórias de família para montar minha árvore genealógica demonstram que judeus sefaraditas também compuseram minha família ao fugirem da inquisição católica junto a árabes muçulmanos; e que uma bisavó nativo-americana foi caçada no mato e forçada a casar-se um neto de europeus. 
 
-Hoje eu sei que bancas de concurso não são capazes de compreender a complexidade da minha identidade; que parte dos movimentos identitários me querem como militância, porém não aceitam que o meu sofrimento também é resultado de injustiças diversas, inclusive as raciais, pois apesar de não branco, não sou negro o suficiente. Felizmente há quem pense diferente e também sofre por isso, a exemplo da [Beatriz Bueno](https://parditude.com/quem-e-beatriz-bueno) e sua [luta antiracista multirracial e seu projeto acadêmico para a conceituação de pardidute](https://www.youtube.com/watch?v=J81SKJNE25A).
+Hoje eu sei que bancas de concurso não são capazes de compreender a complexidade da minha identidade; que parte dos movimentos identitários me querem como militância, porém não aceitam que o meu sofrimento também é resultado de injustiças diversas, inclusive as raciais, pois apesar de não branco, não sou negro o suficiente. Felizmente há quem pense diferente e também sofre por isso, a exemplo da [Beatriz Bueno](https://parditude.com/quem-e-beatriz-bueno) e sua [luta antiracista multirracial e seu projeto acadêmico para a conceituação de parditude](https://www.youtube.com/watch?v=J81SKJNE25A).
 
-Agora eu sei que sou tudo e isso e muito mais: sou híbrido; diverso; neurodiverso. Um mestiço de tudo que o brasileiro é; um cidadão do Mundo na pele, no sangue, na cultura e na mente.  Portanto, se precisarem de um nome para me classificar, aviso que não há um que abarque toda a realidade do meu Ser. Que seja então: [PARDIDUTE](https://parditude.com). 
+Agora eu sei que sou tudo e isso e muito mais: sou híbrido; diverso; neurodiverso. Um mestiço de tudo que o brasileiro é; um cidadão do Mundo na pele, no sangue, na cultura e na mente.  Portanto, se precisarem de um nome para me classificar, aviso que não há um que abarque toda a realidade do meu Ser. Que seja então: [PARDITUDE](https://parditude.com). 

@@ -2,6 +2,7 @@
 title = "For a truly SOCIAL World"
 date = 2026-04-14
 draft = false
+authors = ["Laudivan Almeida"]
 path = "en/posts/2026/002"
 
 [taxonomies]

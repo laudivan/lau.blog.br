@@ -2,6 +2,7 @@
 title = "Que a criança viva!"
 date = 2026-05-11T18:54:12-03:00
 draft = false
+authors = ["Laudivan Almeida"]
 path = "posts/2026/003"
 
 [taxonomies]

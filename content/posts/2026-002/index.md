@@ -2,6 +2,7 @@
 title = "Por um Mundo mais SOCIAL"
 date = 2026-04-14
 draft = false
+authors = ["Laudivan Almeida"]
 path = "posts/2026/002"
 
 [taxonomies]

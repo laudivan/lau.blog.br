@@ -2,13 +2,15 @@
 title = "A cripple running a marathon"
 date = 2025-12-29T11:44:09-03:00
 draft = false
+authors = ["Laudivan Almeida"]
 path = "en/posts/2025/001"
 
 [taxonomies]
 tags = ["depression", "disabilities", "will"]
+categories = ["Articles"]
 
 [extra]
-social_image = "./2026-09-25_crazy_head.png"
+social_image = "2026-09-25_crazy_head.png"
 +++
 It is difficult to explain why I cannot accomplish certain things under the emotional roller-coaster of depression. It is common to receive criticism like "how did you lose that opportunity?!" or empty motivational advice such as "just push yourself and you’ll do it".
 

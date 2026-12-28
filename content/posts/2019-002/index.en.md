@@ -8,6 +8,9 @@ path = "en/posts/2019/002"
 [taxonomies]
 tags = ["Poetry", "Mythology", "Icarus", "Inspiration", "Empathy"]
 categories = ["Poems"]
+
+[extra]
+social_image = "2026-09-25_angel.png"
 +++
 No, it wasn't just a single time
 
