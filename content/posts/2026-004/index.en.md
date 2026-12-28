@@ -3,7 +3,7 @@ title = "In Response to Icarus"
 date = 2026-12-27T22:47:00-03:00
 draft = false
 authors = ["Fernando Constantino de Moura Muniz Neto"]
-path = "posts/2026/004"
+path = "en/posts/2026/004"
 
 [taxonomies]
 tags = ["Poetry", "Mythology", "Icarus", "Inspiration", "Empathy"]
@@ -12,7 +12,7 @@ categories = ["Poems"]
 [extra]
 social_image = "2026-09-25_angel.png"
 +++
-_A response from my dear Masonic brother, Fernando Muniz, to [The Dream of Icarus](/posts/2019-002/index.md)_
+_A response from my dear Masonic brother, Fernando Muniz, to [The Dream of Icarus](@/posts/2019-002/index.en.md)_
 \
 Icarus, stay a little longer
 \
