@@ -38,7 +38,8 @@ theme = "dark-plus"
 [extra]
 title_separator = "|"
 logo = "/icon.svg"
-google_analytics = "G-MP0WQ14YRL"
+google_analytics = "G-RWQFBRBJYT"
+google_adsense = "ca-pub-8133090208731224"
 language_code = "pt-BR"
 opengraph = true
 timezone = "UTC"
