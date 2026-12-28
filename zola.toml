@@ -55,8 +55,11 @@ menu = [
 
 social_links = [
   { platform = "github", user_id = "laudivan" },
-  { platform = "mastodon", user_id = "@l4u" },
+  { platform = "mastodon", user_id = "@lau@bolha.us" },
+  { platform = "bsky", user_id = "@tiolau.bsky.social" },
   { platform = "matrix", user_id = "@laudivan:fedora.im" },
+  { platform = "youtube", user_id = "@tiol4u" },
+  { platform = "linkedin", user_id = "laudivan" },
   { platform = "feed", user_id = true },
 ]
 
